@@ -1,0 +1,784 @@
+{
+ "kpi": {
+  "net_sales": 33054402.38,
+  "gross_sales": 36784735.01,
+  "discount": 3730378.4,
+  "profit": 3966902.97,
+  "orders": 65752,
+  "lines": 180519,
+  "shipped_lines": 172765,
+  "late_lines": 98977,
+  "late_rate": 57.29,
+  "avg_delay": 0.57,
+  "sales_at_risk": 18082555.3,
+  "cancel_rate": 4.3,
+  "fraud_rate": 2.25,
+  "margin": 12.0,
+  "loss_pct": 18.71,
+  "loss_amount": 3883547.35
+ },
+ "modes": {
+  "First Class": {
+   "lines": 27814,
+   "late_rate": 100.0,
+   "avg_actual": 2.0,
+   "avg_delay": 1.0,
+   "promised": 1,
+   "at_risk": 4860949.75,
+   "hist": {
+    "2": 26513
+   }
+  },
+  "Same Day": {
+   "lines": 9737,
+   "late_rate": 47.93,
+   "avg_actual": 0.48,
+   "avg_delay": 0.48,
+   "promised": 0,
+   "at_risk": 787236.73,
+   "hist": {
+    "0": 4839,
+    "1": 4454
+   }
+  },
+  "Second Class": {
+   "lines": 35216,
+   "late_rate": 79.83,
+   "avg_actual": 3.99,
+   "avg_delay": 1.99,
+   "promised": 2,
+   "at_risk": 4918062.8,
+   "hist": {
+    "2": 6819,
+    "3": 6759,
+    "4": 6759,
+    "5": 6772,
+    "6": 6697
+   }
+  },
+  "Standard Class": {
+   "lines": 107752,
+   "late_rate": 39.77,
+   "avg_actual": 3.99,
+   "avg_delay": -0.01,
+   "promised": 4,
+   "at_risk": 7516306.02,
+   "hist": {
+    "2": 20873,
+    "3": 20719,
+    "4": 20538,
+    "5": 20231,
+    "6": 20792
+   }
+  }
+ },
+ "regions": [
+  {
+   "market": "Europe",
+   "region": "Western Europe",
+   "lines": 27109,
+   "late_rate": 58.53,
+   "at_risk": 2957445.0
+  },
+  {
+   "market": "LATAM",
+   "region": "Central America",
+   "lines": 28341,
+   "late_rate": 57.11,
+   "at_risk": 2794609.15
+  },
+  {
+   "market": "LATAM",
+   "region": "South America",
+   "lines": 14935,
+   "late_rate": 57.18,
+   "at_risk": 1444511.58
+  },
+  {
+   "market": "Europe",
+   "region": "Northern Europe",
+   "lines": 9792,
+   "late_rate": 56.25,
+   "at_risk": 1037341.15
+  },
+  {
+   "market": "Europe",
+   "region": "Southern Europe",
+   "lines": 9431,
+   "late_rate": 56.8,
+   "at_risk": 987398.22
+  },
+  {
+   "market": "Pacific Asia",
+   "region": "Oceania",
+   "lines": 10148,
+   "late_rate": 56.32,
+   "at_risk": 969617.52
+  },
+  {
+   "market": "Pacific Asia",
+   "region": "Southeast Asia",
+   "lines": 9539,
+   "late_rate": 57.98,
+   "at_risk": 964124.65
+  },
+  {
+   "market": "Pacific Asia",
+   "region": "South Asia",
+   "lines": 7731,
+   "late_rate": 58.35,
+   "at_risk": 785209.49
+  },
+  {
+   "market": "LATAM",
+   "region": "Caribbean",
+   "lines": 8318,
+   "late_rate": 55.53,
+   "at_risk": 782685.72
+  },
+  {
+   "market": "USCA",
+   "region": "West of USA ",
+   "lines": 7993,
+   "late_rate": 56.79,
+   "at_risk": 752118.09
+  },
+  {
+   "market": "Pacific Asia",
+   "region": "Eastern Asia",
+   "lines": 7280,
+   "late_rate": 56.72,
+   "at_risk": 728551.7
+  },
+  {
+   "market": "USCA",
+   "region": "East of USA",
+   "lines": 6915,
+   "late_rate": 58.17,
+   "at_risk": 677413.06
+  },
+  {
+   "market": "Pacific Asia",
+   "region": "West Asia",
+   "lines": 6009,
+   "late_rate": 57.81,
+   "at_risk": 590250.09
+  },
+  {
+   "market": "USCA",
+   "region": "US Center ",
+   "lines": 5887,
+   "late_rate": 57.53,
+   "at_risk": 573700.71
+  },
+  {
+   "market": "USCA",
+   "region": "South of  USA ",
+   "lines": 4045,
+   "late_rate": 58.52,
+   "at_risk": 392604.85
+  },
+  {
+   "market": "Europe",
+   "region": "Eastern Europe",
+   "lines": 3920,
+   "late_rate": 57.65,
+   "at_risk": 388903.5
+  },
+  {
+   "market": "Africa",
+   "region": "West Africa",
+   "lines": 3696,
+   "late_rate": 54.69,
+   "at_risk": 345527.64
+  },
+  {
+   "market": "Africa",
+   "region": "North Africa",
+   "lines": 3232,
+   "late_rate": 57.1,
+   "at_risk": 307430.24
+  },
+  {
+   "market": "Africa",
+   "region": "East Africa",
+   "lines": 1852,
+   "late_rate": 58.17,
+   "at_risk": 189034.38
+  },
+  {
+   "market": "Africa",
+   "region": "Central Africa",
+   "lines": 1677,
+   "late_rate": 60.15,
+   "at_risk": 168040.17
+  },
+  {
+   "market": "Africa",
+   "region": "Southern Africa",
+   "lines": 1157,
+   "late_rate": 56.09,
+   "at_risk": 110857.48
+  },
+  {
+   "market": "USCA",
+   "region": "Canada",
+   "lines": 959,
+   "late_rate": 51.6,
+   "at_risk": 81679.45
+  },
+  {
+   "market": "Pacific Asia",
+   "region": "Central Asia",
+   "lines": 553,
+   "late_rate": 56.46,
+   "at_risk": 53501.46
+  }
+ ],
+ "markets": [
+  {
+   "market": "Africa",
+   "late_rate": 56.84
+  },
+  {
+   "market": "Europe",
+   "late_rate": 57.69
+  },
+  {
+   "market": "LATAM",
+   "late_rate": 56.87
+  },
+  {
+   "market": "Pacific Asia",
+   "late_rate": 57.38
+  },
+  {
+   "market": "USCA",
+   "late_rate": 57.41
+  }
+ ],
+ "categories": [
+  {
+   "category": "Fishing",
+   "at_risk": 3419519.23,
+   "share": 18.91
+  },
+  {
+   "category": "Cleats",
+   "at_risk": 2181928.53,
+   "share": 12.07
+  },
+  {
+   "category": "Camping & Hiking",
+   "at_risk": 2018202.02,
+   "share": 11.16
+  },
+  {
+   "category": "Cardio Equipment",
+   "at_risk": 1802598.5,
+   "share": 9.97
+  },
+  {
+   "category": "Women's Apparel",
+   "at_risk": 1545062.0,
+   "share": 8.54
+  },
+  {
+   "category": "Water Sports",
+   "at_risk": 1534858.63,
+   "share": 8.49
+  },
+  {
+   "category": "Indoor/Outdoor Games",
+   "at_risk": 1422487.55,
+   "share": 7.87
+  },
+  {
+   "category": "Men's Footwear",
+   "at_risk": 1415515.08,
+   "share": 7.83
+  },
+  {
+   "category": "Shop By Sport",
+   "at_risk": 648153.86,
+   "share": 3.58
+  },
+  {
+   "category": "Computers",
+   "at_risk": 301597.5,
+   "share": 1.67
+  },
+  {
+   "category": "Electronics",
+   "at_risk": 185521.42,
+   "share": 1.03
+  },
+  {
+   "category": "Cameras ",
+   "at_risk": 139682.7,
+   "share": 0.77
+  },
+  {
+   "category": "Garden",
+   "at_risk": 128689.95,
+   "share": 0.71
+  },
+  {
+   "category": "Crafts",
+   "at_risk": 112398.2,
+   "share": 0.62
+  },
+  {
+   "category": "Children's Clothing",
+   "at_risk": 111499.43,
+   "share": 0.62
+  },
+  {
+   "category": "Girls' Apparel",
+   "at_risk": 71342.33,
+   "share": 0.39
+  },
+  {
+   "category": "Women's Clothing",
+   "at_risk": 71143.19,
+   "share": 0.39
+  },
+  {
+   "category": "Accessories",
+   "at_risk": 68902.39,
+   "share": 0.38
+  },
+  {
+   "category": "Golf Gloves",
+   "at_risk": 60078.03,
+   "share": 0.33
+  },
+  {
+   "category": "Sporting Goods",
+   "at_risk": 58378.82,
+   "share": 0.32
+  },
+  {
+   "category": "Music",
+   "at_risk": 58342.51,
+   "share": 0.32
+  },
+  {
+   "category": "Consumer Electronics",
+   "at_risk": 54040.27,
+   "share": 0.3
+  },
+  {
+   "category": "Health and Beauty",
+   "at_risk": 53347.91,
+   "share": 0.3
+  },
+  {
+   "category": "Golf Shoes",
+   "at_risk": 53339.63,
+   "share": 0.29
+  },
+  {
+   "category": "Kids' Golf Clubs",
+   "at_risk": 48728.16,
+   "share": 0.27
+  },
+  {
+   "category": "Baseball & Softball",
+   "at_risk": 45199.49,
+   "share": 0.25
+  },
+  {
+   "category": "Boxing & MMA",
+   "at_risk": 43496.05,
+   "share": 0.24
+  },
+  {
+   "category": "DVDs",
+   "at_risk": 38168.11,
+   "share": 0.21
+  },
+  {
+   "category": "Golf Balls",
+   "at_risk": 37845.48,
+   "share": 0.21
+  },
+  {
+   "category": "Trade-In",
+   "at_risk": 35425.77,
+   "share": 0.2
+  },
+  {
+   "category": "Hunting & Shooting",
+   "at_risk": 27944.01,
+   "share": 0.15
+  },
+  {
+   "category": "Strength Training",
+   "at_risk": 24395.74,
+   "share": 0.13
+  },
+  {
+   "category": "Hockey",
+   "at_risk": 23009.75,
+   "share": 0.13
+  },
+  {
+   "category": "Tennis & Racquet",
+   "at_risk": 22649.88,
+   "share": 0.13
+  },
+  {
+   "category": "Pet Supplies",
+   "at_risk": 22005.62,
+   "share": 0.12
+  },
+  {
+   "category": "Lacrosse",
+   "at_risk": 21755.84,
+   "share": 0.12
+  },
+  {
+   "category": "Men's Clothing",
+   "at_risk": 21402.32,
+   "share": 0.12
+  },
+  {
+   "category": "Women's Golf Clubs",
+   "at_risk": 20832.22,
+   "share": 0.12
+  },
+  {
+   "category": "Men's Golf Clubs",
+   "at_risk": 20100.29,
+   "share": 0.11
+  },
+  {
+   "category": "Fitness Accessories",
+   "at_risk": 18073.93,
+   "share": 0.1
+  },
+  {
+   "category": "Video Games",
+   "at_risk": 16216.13,
+   "share": 0.09
+  },
+  {
+   "category": "Golf Apparel",
+   "at_risk": 16054.6,
+   "share": 0.09
+  },
+  {
+   "category": "Basketball",
+   "at_risk": 14577.13,
+   "share": 0.08
+  },
+  {
+   "category": "Soccer",
+   "at_risk": 13393.29,
+   "share": 0.07
+  },
+  {
+   "category": "As Seen on  TV!",
+   "at_risk": 11541.33,
+   "share": 0.06
+  },
+  {
+   "category": "Golf Bags & Carts",
+   "at_risk": 6470.63,
+   "share": 0.04
+  },
+  {
+   "category": "Books ",
+   "at_risk": 6410.1,
+   "share": 0.04
+  },
+  {
+   "category": "Baby ",
+   "at_risk": 5785.19,
+   "share": 0.03
+  },
+  {
+   "category": "Toys",
+   "at_risk": 3010.93,
+   "share": 0.02
+  },
+  {
+   "category": "CDs ",
+   "at_risk": 1433.63,
+   "share": 0.01
+  }
+ ],
+ "payments": [
+  {
+   "type": "CASH",
+   "lines": 19616,
+   "cancel_rate": 0.0,
+   "fraud_rate": 0.0
+  },
+  {
+   "type": "DEBIT",
+   "lines": 69295,
+   "cancel_rate": 0.0,
+   "fraud_rate": 0.0
+  },
+  {
+   "type": "PAYMENT",
+   "lines": 41725,
+   "cancel_rate": 0.0,
+   "fraud_rate": 0.0
+  },
+  {
+   "type": "TRANSFER",
+   "lines": 49883,
+   "cancel_rate": 15.54,
+   "fraud_rate": 8.14
+  }
+ ],
+ "monthly": [
+  {
+   "ym": "2015-01",
+   "net": 945382.16,
+   "late_rate": 56.32,
+   "lines": 5322
+  },
+  {
+   "ym": "2015-02",
+   "net": 833012.43,
+   "late_rate": 57.81,
+   "lines": 4729
+  },
+  {
+   "ym": "2015-03",
+   "net": 944050.11,
+   "late_rate": 57.27,
+   "lines": 5362
+  },
+  {
+   "ym": "2015-04",
+   "net": 912004.4,
+   "late_rate": 56.15,
+   "lines": 5126
+  },
+  {
+   "ym": "2015-05",
+   "net": 943939.77,
+   "late_rate": 58.01,
+   "lines": 5357
+  },
+  {
+   "ym": "2015-06",
+   "net": 920242.06,
+   "late_rate": 56.6,
+   "lines": 5134
+  },
+  {
+   "ym": "2015-07",
+   "net": 932936.79,
+   "late_rate": 57.36,
+   "lines": 5299
+  },
+  {
+   "ym": "2015-08",
+   "net": 925192.87,
+   "late_rate": 58.43,
+   "lines": 5273
+  },
+  {
+   "ym": "2015-09",
+   "net": 914522.37,
+   "late_rate": 59.16,
+   "lines": 5140
+  },
+  {
+   "ym": "2015-10",
+   "net": 943131.1,
+   "late_rate": 57.28,
+   "lines": 5302
+  },
+  {
+   "ym": "2015-11",
+   "net": 924602.57,
+   "late_rate": 56.6,
+   "lines": 5235
+  },
+  {
+   "ym": "2015-12",
+   "net": 950526.92,
+   "late_rate": 57.04,
+   "lines": 5371
+  },
+  {
+   "ym": "2016-01",
+   "net": 940283.63,
+   "late_rate": 57.88,
+   "lines": 5317
+  },
+  {
+   "ym": "2016-02",
+   "net": 870116.75,
+   "late_rate": 56.59,
+   "lines": 4894
+  },
+  {
+   "ym": "2016-03",
+   "net": 921487.73,
+   "late_rate": 57.86,
+   "lines": 5210
+  },
+  {
+   "ym": "2016-04",
+   "net": 900492.92,
+   "late_rate": 57.68,
+   "lines": 5097
+  },
+  {
+   "ym": "2016-05",
+   "net": 924978.22,
+   "late_rate": 58.51,
+   "lines": 5302
+  },
+  {
+   "ym": "2016-06",
+   "net": 901448.01,
+   "late_rate": 59.31,
+   "lines": 5054
+  },
+  {
+   "ym": "2016-07",
+   "net": 939216.4,
+   "late_rate": 55.17,
+   "lines": 5305
+  },
+  {
+   "ym": "2016-08",
+   "net": 942408.94,
+   "late_rate": 57.03,
+   "lines": 5334
+  },
+  {
+   "ym": "2016-09",
+   "net": 900371.63,
+   "late_rate": 57.07,
+   "lines": 5160
+  },
+  {
+   "ym": "2016-10",
+   "net": 941882.28,
+   "late_rate": 56.8,
+   "lines": 5398
+  },
+  {
+   "ym": "2016-11",
+   "net": 941197.36,
+   "late_rate": 57.41,
+   "lines": 5210
+  },
+  {
+   "ym": "2016-12",
+   "net": 932112.89,
+   "late_rate": 58.47,
+   "lines": 5269
+  },
+  {
+   "ym": "2017-01",
+   "net": 925472.62,
+   "late_rate": 55.57,
+   "lines": 5217
+  },
+  {
+   "ym": "2017-02",
+   "net": 891924.29,
+   "late_rate": 57.37,
+   "lines": 4906
+  },
+  {
+   "ym": "2017-03",
+   "net": 942290.43,
+   "late_rate": 57.43,
+   "lines": 5347
+  },
+  {
+   "ym": "2017-04",
+   "net": 932318.2,
+   "late_rate": 56.29,
+   "lines": 5212
+  },
+  {
+   "ym": "2017-05",
+   "net": 993199.05,
+   "late_rate": 56.46,
+   "lines": 5317
+  },
+  {
+   "ym": "2017-06",
+   "net": 927445.97,
+   "late_rate": 56.0,
+   "lines": 4951
+  },
+  {
+   "ym": "2017-07",
+   "net": 992423.43,
+   "late_rate": 57.66,
+   "lines": 5318
+  },
+  {
+   "ym": "2017-08",
+   "net": 996507.88,
+   "late_rate": 58.58,
+   "lines": 5305
+  },
+  {
+   "ym": "2017-09",
+   "net": 1027111.73,
+   "late_rate": 57.07,
+   "lines": 5189
+  },
+  {
+   "ym": "2017-10",
+   "net": 966081.41,
+   "late_rate": 55.79,
+   "lines": 2255
+  },
+  {
+   "ym": "2017-11",
+   "net": 563393.47,
+   "late_rate": 57.87,
+   "lines": 2055
+  },
+  {
+   "ym": "2017-12",
+   "net": 452741.53,
+   "late_rate": 57.71,
+   "lines": 2124
+  },
+  {
+   "ym": "2018-01",
+   "net": 297952.05,
+   "late_rate": 58.66,
+   "lines": 2123
+  }
+ ],
+ "delivery_status": [
+  {
+   "status": "Advance shipping",
+   "lines": 41592,
+   "share": 23.04
+  },
+  {
+   "status": "Late delivery",
+   "lines": 98977,
+   "share": 54.83
+  },
+  {
+   "status": "Shipping canceled",
+   "lines": 7754,
+   "share": 4.3
+  },
+  {
+   "status": "Shipping on time",
+   "lines": 32196,
+   "share": 17.84
+  }
+ ]
+}
