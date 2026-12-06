@@ -3,6 +3,8 @@
 **DSA 3050A · Business Intelligence & Data Visualization · USIU-Africa**
 Five-week group project · December 2026
 
+**Live web dashboard:** [dataco-dashboard.vercel.app](https://dataco-dashboard.vercel.app/#overview)
+
 **Live report (Power BI Service):** [Open the published dashboard](https://app.powerbi.com/view?r=eyJrIjoiODM1MGQxODktYWFiYS00MzdjLTllYzctODQ2YWFhMDVjZjI1IiwidCI6IjE2ZDgzZWU2LTI1NGEtNDY5ZC1hNmNjLTU0ZTJjYTIzMTNlNyIsImMiOjh9&embedImagePlaceholder=true)
 
 ---
@@ -86,6 +88,7 @@ DSA3050-END-PROJECT/
 ├── DataCo_Delivery_Risk.pbix      ← Power BI report file
 ├── report/                        ← final report (PDF and Word)
 ├── slides/                        ← presentation (PDF and PPTX)
+├── website/                       ← web dashboard deployed on Vercel (index.html, vercel.json)
 ├── powerquery/                    ← M code for every query
 │   ├── 00_SourceFilePath.pq       ← file-path parameter
 │   ├── 01_map_Country.pq          ← Spanish → English country lookup
@@ -122,7 +125,11 @@ Adjust this tree if your folders differ.
 6. Click **Close & Apply**, then **Refresh**.
 7. Check the row counts in Table view: FactOrderLines 180,519 · DimProduct 118 · DimCustomer 20,652 · DimGeography 3,772 · DimShippingMode 4.
 
-If you only want to view the dashboards, use the Power BI Service link at the top of this page.
+If you only want to view the dashboards, use the web dashboard or the Power BI Service link at the top of this page.
+
+### Web dashboard
+
+An interactive web version of the analysis (10 sections, including a promise scenario, a filterable explorer with CSV export, and a decision center) is live at **https://dataco-dashboard.vercel.app/#overview**. Its source is in `website/` (`index.html` + `vercel.json` with security headers). It loads no external resources, sets no cookies and contains aggregated data only.
 
 ---
 
